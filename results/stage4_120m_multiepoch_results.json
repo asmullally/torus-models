@@ -1,0 +1,275 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080 (sm_120)",
+  "params_m": 119.56,
+  "best_total_tokens_m": 118.79,
+  "init_val_ppls": {
+    "python": 8.012,
+    "c_cpp": 6.552,
+    "web_sys": 6.469,
+    "docs_man": 9.593,
+    "avg": 7.657
+  },
+  "best_val_ppls": {
+    "python": 7.487,
+    "c_cpp": 6.13,
+    "web_sys": 6.072,
+    "docs_man": 8.757,
+    "avg": 7.112
+  },
+  "trajectory": [
+    {
+      "extra_step": 0,
+      "total_tokens_m": 53.25,
+      "val_ppls": {
+        "python": 8.012,
+        "c_cpp": 6.552,
+        "web_sys": 6.469,
+        "docs_man": 9.593,
+        "avg": 7.657
+      },
+      "max_over_std": 13.8,
+      "mean_kurtosis": 3.142,
+      "k_nnz_pct": 2.26
+    },
+    {
+      "extra_step": 2000,
+      "total_tokens_m": 61.44,
+      "train_loss": 1.9179,
+      "val_ppls": {
+        "python": 8.711,
+        "c_cpp": 7.006,
+        "web_sys": 6.8,
+        "docs_man": 10.229,
+        "avg": 8.186
+      },
+      "max_over_std": 14.38,
+      "mean_kurtosis": 3.138,
+      "k_nnz_pct": 2.19
+    },
+    {
+      "extra_step": 4000,
+      "total_tokens_m": 69.63,
+      "train_loss": 1.8585,
+      "val_ppls": {
+        "python": 8.604,
+        "c_cpp": 6.936,
+        "web_sys": 6.801,
+        "docs_man": 10.146,
+        "avg": 8.122
+      },
+      "max_over_std": 14.83,
+      "mean_kurtosis": 3.136,
+      "k_nnz_pct": 2.08
+    },
+    {
+      "extra_step": 6000,
+      "total_tokens_m": 77.83,
+      "train_loss": 1.4987,
+      "val_ppls": {
+        "python": 8.551,
+        "c_cpp": 6.923,
+        "web_sys": 6.765,
+        "docs_man": 10.164,
+        "avg": 8.101
+      },
+      "max_over_std": 15.2,
+      "mean_kurtosis": 3.133,
+      "k_nnz_pct": 2.12
+    },
+    {
+      "extra_step": 8000,
+      "total_tokens_m": 86.02,
+      "train_loss": 1.7262,
+      "val_ppls": {
+        "python": 8.388,
+        "c_cpp": 6.843,
+        "web_sys": 6.634,
+        "docs_man": 9.818,
+        "avg": 7.921
+      },
+      "max_over_std": 15.69,
+      "mean_kurtosis": 3.132,
+      "k_nnz_pct": 2.31
+    },
+    {
+      "extra_step": 10000,
+      "total_tokens_m": 94.21,
+      "train_loss": 1.6997,
+      "val_ppls": {
+        "python": 8.354,
+        "c_cpp": 6.905,
+        "web_sys": 6.659,
+        "docs_man": 9.805,
+        "avg": 7.931
+      },
+      "max_over_std": 16.03,
+      "mean_kurtosis": 3.132,
+      "k_nnz_pct": 2.35
+    },
+    {
+      "extra_step": 12000,
+      "total_tokens_m": 102.4,
+      "train_loss": 1.8218,
+      "val_ppls": {
+        "python": 8.369,
+        "c_cpp": 6.781,
+        "web_sys": 6.587,
+        "docs_man": 9.616,
+        "avg": 7.838
+      },
+      "max_over_std": 16.42,
+      "mean_kurtosis": 3.131,
+      "k_nnz_pct": 2.39
+    },
+    {
+      "extra_step": 14000,
+      "total_tokens_m": 110.59,
+      "train_loss": 1.4678,
+      "val_ppls": {
+        "python": 7.822,
+        "c_cpp": 6.349,
+        "web_sys": 6.3,
+        "docs_man": 9.008,
+        "avg": 7.37
+      },
+      "max_over_std": 16.52,
+      "mean_kurtosis": 3.13,
+      "k_nnz_pct": 2.4
+    },
+    {
+      "extra_step": 16000,
+      "total_tokens_m": 118.79,
+      "train_loss": 1.3923,
+      "val_ppls": {
+        "python": 7.487,
+        "c_cpp": 6.13,
+        "web_sys": 6.072,
+        "docs_man": 8.757,
+        "avg": 7.112
+      },
+      "max_over_std": 16.39,
+      "mean_kurtosis": 3.129,
+      "k_nnz_pct": 2.37
+    }
+  ],
+  "best_outliers": {
+    "max_over_std": 16.387,
+    "mean_kurtosis": 3.129,
+    "k_nnz_total": 2681663.0,
+    "k_nnz_pct": 2.368
+  },
+  "decode_cuda_graph": {
+    "fp32": {
+      "vram_mb": 432.1,
+      "stream_tps": 912.6,
+      "burst_tps": 907.6,
+      "using_graph": true
+    },
+    "packed_int4": {
+      "vram_mb": 65.2,
+      "stream_tps": 1419.1,
+      "burst_tps": 1435.7,
+      "using_graph": true
+    }
+  },
+  "kv_cache_120m": [
+    {
+      "name": "FP32 Uncompressed",
+      "bpw": 32.0,
+      "comp_x": 1.0,
+      "k_nnz": 0.0,
+      "ppl": 8.794
+    },
+    {
+      "name": "Control RTN INT4",
+      "bpw": 4.0,
+      "comp_x": 8.0,
+      "k_nnz": 0.0,
+      "ppl": 8.892
+    },
+    {
+      "name": "Control RTN INT3",
+      "bpw": 3.0,
+      "comp_x": 10.67,
+      "k_nnz": 0.0,
+      "ppl": 9.357
+    },
+    {
+      "name": "Control RTN INT2",
+      "bpw": 2.0,
+      "comp_x": 16.0,
+      "k_nnz": 0.0,
+      "ppl": 71.201
+    },
+    {
+      "name": "TORUS TwoErrorKVCache (r=32)",
+      "bpw": 0.84,
+      "comp_x": 38.15,
+      "k_nnz": 66.6,
+      "ppl": 9.19
+    },
+    {
+      "name": "TORUS TwoErrorKVCache (r=48)",
+      "bpw": 1.25,
+      "comp_x": 25.55,
+      "k_nnz": 29.3,
+      "ppl": 8.509
+    },
+    {
+      "name": "TORUS TwoErrorKVCache (r=72)",
+      "bpw": 1.88,
+      "comp_x": 17.06,
+      "k_nnz": 8.1,
+      "ppl": 8.48
+    }
+  ],
+  "python_ast60": {
+    "greedy": 63.3,
+    "rep118": 65.0,
+    "rep118_nt": 65.0,
+    "live_kv_r48": 70.0
+  },
+  "shown_python": [
+    {
+      "module": "base64.py",
+      "func": "_input_type_check",
+      "source": "def _input_type_check(s):\n    if s is None:\n        return s\n\n    # No need to decode the file.\n    if s is None:\n        return s\n\n    # Now decode the file.\n    if s is None:\n        return s\n\n    # Now decode the file.\n    if s is None:\n        return s\n\n    # Now decode the file.\n    if s is None:\n        return s\n\n    # Now decode the file.\n    if s is None:\n        return s\n\n    # Now decode the file."
+    },
+    {
+      "module": "ntpath.py",
+      "func": "splitext",
+      "source": "def splitext(p):\n    \"\"\"Split a path into a single path separator.\n\n    The first path separator is the first dot in the first dot.  It is\n    the second dot in the second dot.  The first dot is the first dot\n    in the second dot.  The second dot is the first dot in the second\n    dot.\n\n    \"\"\"\n    p = os.fspath(p)\n    if p == '/':\n        return p\n    else:\n        return p"
+    }
+  ],
+  "multi_demos": [
+    {
+      "lang": "C/C++",
+      "prompt": "/* LANG: c_cpp | FILE: ringbuf.c */\nstatic inline int ringbuf_push(struct ringbuf *rb, uint8_t byte) {",
+      "completion": "\n\treturn 0;\n}\n\n/*!\n * \\brief Retrieve the current head of the ring buffer\n */\nstatic inline int ringbuf_push(struct ringbuf *rb, uint8_t byte) {\n\treturn 0;\n}\n\n/*!\n * \\brief Retrieves the current head of the ring buffer\n */\nstatic inline int ringbuf_push"
+    },
+    {
+      "lang": "JavaScript",
+      "prompt": "// LANG: js | FILE: cache.js\nfunction createLRUCache(maxEntries) {",
+      "completion": "\n  return new LRUCache({\n    name: 'LRUCache',\n    type: 'LRUCache',\n    size: 2,\n    limit: 3,\n    limit: 4,\n    limit: 5,\n    limit: 6,\n    limit: 7,\n    limit: 8,\n    limit: 9,\n    limit: 10,\n    limit: 11,\n    limit: 12,\n    limit"
+    },
+    {
+      "lang": "Linux Manpage",
+      "prompt": "# LANG: man | PAGE: man2/mmap.2\n## NAME\nmmap - map or unmap files or devices into memory\n## DESCRIPTION\n",
+      "completion": "The\nmmap\ncommand creates a mapping from the file system and its associated\nmmap (or filesystem)\nfilesystem.  It is used by\nmmap (1),\nand\nmmap (2),\nto map the file system and its associated\nmmap (3).\nThe\nmmap\ncommand creates a mapping from memory to the file system,\nwhich is used by\nmmap (3)\n"
+    }
+  ],
+  "crt_3072x768": {
+    "clean": true,
+    "bit_caught": true,
+    "p1_caught": true,
+    "ms": 1.069
+  },
+  "erasure_478mb": {
+    "total_mb": 478.27,
+    "encode_ms": 3575.2,
+    "recover_ms": 5697.4,
+    "max_diff": 0.0
+  },
+  "cont_train_min": 36.83,
+  "total_wall_min": 43.59
+}

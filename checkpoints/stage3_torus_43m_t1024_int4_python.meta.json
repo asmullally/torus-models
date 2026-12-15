@@ -1,0 +1,14 @@
+{
+  "name": "torus-code-43m-python",
+  "desc": "43.01M 12L T=1024 Split-Lattice INT4 Python Flagship (Stage 3)",
+  "tok_path": "../tokenizers/bpe_2048.json",
+  "vocab_size": 2048,
+  "dim": 512,
+  "n_layers": 12,
+  "n_heads": 8,
+  "hidden_dim": 1536,
+  "max_seq_len": 1024,
+  "bits": 4,
+  "deadzone": 0.65,
+  "qk_norm": true
+}

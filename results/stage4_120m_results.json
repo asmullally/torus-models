@@ -1,0 +1,247 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080 (sm_120)",
+  "params_m": 119.56,
+  "dataset": {
+    "vocab_size": 4096,
+    "train_docs": 21676,
+    "raw_train_mb": 152.12,
+    "train_tokens": 53911267,
+    "bytes_per_token": 2.82,
+    "bucket_mb": {
+      "python": 36.52,
+      "c_cpp": 42.42,
+      "web_sys": 28.31,
+      "docs": 12.52,
+      "man": 32.35
+    },
+    "val_tokens": {
+      "python": 920382,
+      "c_cpp": 1493019,
+      "web_sys": 578968,
+      "docs_man": 1402065
+    },
+    "func_prompts": 60,
+    "build_sec": 69.96
+  },
+  "best_step": 13000,
+  "best_tokens_m": 53.25,
+  "best_val_ppls": {
+    "python": 8.012,
+    "c_cpp": 6.552,
+    "web_sys": 6.469,
+    "docs_man": 9.593,
+    "avg": 7.657
+  },
+  "train_tok_s": 29569.0,
+  "train_min": 30.01,
+  "trajectory": [
+    {
+      "step": 2000,
+      "tokens_m": 8.19,
+      "train_loss": 2.8434,
+      "val_ppls": {
+        "python": 22.456,
+        "c_cpp": 21.177,
+        "web_sys": 20.141,
+        "docs_man": 36.458,
+        "avg": 25.058
+      },
+      "max_over_std": 7.2,
+      "mean_kurtosis": 3.072,
+      "k_nnz_pct": 0.94
+    },
+    {
+      "step": 4000,
+      "tokens_m": 16.38,
+      "train_loss": 2.3696,
+      "val_ppls": {
+        "python": 12.656,
+        "c_cpp": 10.605,
+        "web_sys": 9.809,
+        "docs_man": 16.618,
+        "avg": 12.422
+      },
+      "max_over_std": 8.81,
+      "mean_kurtosis": 3.12,
+      "k_nnz_pct": 0.9
+    },
+    {
+      "step": 6000,
+      "tokens_m": 24.58,
+      "train_loss": 1.8806,
+      "val_ppls": {
+        "python": 11.02,
+        "c_cpp": 9.006,
+        "web_sys": 8.705,
+        "docs_man": 14.122,
+        "avg": 10.713
+      },
+      "max_over_std": 9.5,
+      "mean_kurtosis": 3.133,
+      "k_nnz_pct": 1.74
+    },
+    {
+      "step": 8000,
+      "tokens_m": 32.77,
+      "train_loss": 2.4436,
+      "val_ppls": {
+        "python": 10.094,
+        "c_cpp": 8.55,
+        "web_sys": 7.767,
+        "docs_man": 13.121,
+        "avg": 9.883
+      },
+      "max_over_std": 11.5,
+      "mean_kurtosis": 3.14,
+      "k_nnz_pct": 2.41
+    },
+    {
+      "step": 10000,
+      "tokens_m": 40.96,
+      "train_loss": 0.9591,
+      "val_ppls": {
+        "python": 9.74,
+        "c_cpp": 7.965,
+        "web_sys": 7.685,
+        "docs_man": 11.926,
+        "avg": 9.329
+      },
+      "max_over_std": 13.11,
+      "mean_kurtosis": 3.142,
+      "k_nnz_pct": 2.35
+    },
+    {
+      "step": 12000,
+      "tokens_m": 49.15,
+      "train_loss": 1.5982,
+      "val_ppls": {
+        "python": 8.52,
+        "c_cpp": 6.978,
+        "web_sys": 6.754,
+        "docs_man": 10.142,
+        "avg": 8.098
+      },
+      "max_over_std": 13.83,
+      "mean_kurtosis": 3.143,
+      "k_nnz_pct": 2.16
+    },
+    {
+      "step": 13000,
+      "tokens_m": 53.25,
+      "train_loss": 2.2499,
+      "val_ppls": {
+        "python": 8.012,
+        "c_cpp": 6.552,
+        "web_sys": 6.469,
+        "docs_man": 9.593,
+        "avg": 7.657
+      },
+      "max_over_std": 13.8,
+      "mean_kurtosis": 3.142,
+      "k_nnz_pct": 2.26
+    }
+  ],
+  "best_outliers": {
+    "max_over_std": 13.804,
+    "mean_kurtosis": 3.142,
+    "k_nnz_total": 2558179.0,
+    "k_nnz_pct": 2.259
+  },
+  "decode_120m": {
+    "fp32_mb": 432.1,
+    "packed_int4_mb": 64.7,
+    "vram_comp_x": 6.67,
+    "fp32_tps": 807.9,
+    "packed_int4_tps": 914.8,
+    "speedup_x": 1.13,
+    "parity_rel_l2": 0.001455
+  },
+  "kv_cache_120m": [
+    {
+      "name": "FP32 Uncompressed",
+      "bpw": 32.0,
+      "comp_x": 1.0,
+      "k_nnz": 0.0,
+      "ppl": 9.47
+    },
+    {
+      "name": "Control RTN INT4",
+      "bpw": 4.0,
+      "comp_x": 8.0,
+      "k_nnz": 0.0,
+      "ppl": 9.517
+    },
+    {
+      "name": "Control RTN INT3",
+      "bpw": 3.0,
+      "comp_x": 10.67,
+      "k_nnz": 0.0,
+      "ppl": 10.003
+    },
+    {
+      "name": "Control RTN INT2",
+      "bpw": 2.0,
+      "comp_x": 16.0,
+      "k_nnz": 0.0,
+      "ppl": 62.601
+    },
+    {
+      "name": "TORUS TwoErrorKVCache (r=32)",
+      "bpw": 0.84,
+      "comp_x": 38.19,
+      "k_nnz": 57.2,
+      "ppl": 9.734
+    },
+    {
+      "name": "TORUS TwoErrorKVCache (r=48)",
+      "bpw": 1.25,
+      "comp_x": 25.56,
+      "k_nnz": 24.0,
+      "ppl": 9.272
+    },
+    {
+      "name": "TORUS TwoErrorKVCache (r=72)",
+      "bpw": 1.88,
+      "comp_x": 17.06,
+      "k_nnz": 7.4,
+      "ppl": 9.243
+    }
+  ],
+  "python_ast60_rep118": 56.7,
+  "python_nt60_rep118": 50.0,
+  "multi_demos": [
+    {
+      "lang": "Python",
+      "prompt": "# LANG: python | FILE: pathutil.py\ndef split_extension(path):",
+      "completion": "\n    \"\"\"\n    Split a extension from the extended extensions file.\n\n    This is a string containing the extensions file extensions,\n    and extensions that are not in the extensions file extensions.\n\n    Parameters\n    ----------\n    path : str\n        The extensions file extensions.\n\n    Returns\n    -------\n    extension : str\n        The extended extensions file extensions.\n\n    See Also\n    --------\n    str.splitext(str)\n\n    "
+    },
+    {
+      "lang": "C/C++",
+      "prompt": "/* LANG: c_cpp | FILE: ringbuf.c */\nstatic inline int ringbuf_push(struct ringbuf *rb, uint8_t byte) {",
+      "completion": "\n  if ((rc = ringbuf_get_buffer(rb->data)) == 0)\n    return 0;\n  else if (rc == 0)\n    return -1;\n  else\n    return 0;\n}\n\n/*\n * This is a macro that will be used to retrieve the data from the\n * ABI.  This is the default behavior for the ABI.  It is not possible to\n * use it directly"
+    },
+    {
+      "lang": "JavaScript",
+      "prompt": "// LANG: js | FILE: cache.js\nfunction createLRUCache(maxEntries) {",
+      "completion": "\n  return new LRUCache({}, maxEntries, maxEntries, maxEntries, maxEntries, maxEntries, maxEntries, maxEntries, maxEntries, maxEntries, maxEntries, maxEntries, maxEntries, maxEntries, maxEntries, maxEntries, maxEntries, maxEntries, maxE"
+    },
+    {
+      "lang": "Linux Manpage",
+      "prompt": "# LANG: man | PAGE: man2/mmap.2\n## NAME\nmmap - map or unmap files or devices into memory\n## DESCRIPTION\n",
+      "completion": "The mmap command is a simple string representation of the MMAP file.\n\n## SYNOPSIS\nmmap [options] [file...]\n\n## DESCRIPTION\nmmap\nis a simple string representation of the MMAP file. It is used by\nmmap(1)\nand\nmmap(2)\nfor more information about the MMAP file.\n\n## OPTIONS\n\n-h, --help\nPrint usage statement"
+    }
+  ],
+  "crt_3072x768": {
+    "clean": true,
+    "bit_caught": true,
+    "p1_caught": true,
+    "ms": 1.009
+  },
+  "erasure_478mb": {
+    "total_mb": 478.27,
+    "encode_ms": 3610.3,
+    "recover_ms": 5674.4,
+    "max_diff": 0.0
+  },
+  "total_wall_min": 33.71
+}

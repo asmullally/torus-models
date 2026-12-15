@@ -1,0 +1,180 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080 (sm_120)",
+  "best_step": 6000,
+  "best_tokens_m": 49.15,
+  "best_val_ppl_t1024": 6.978,
+  "train_tok_s": 63742.0,
+  "train_min": 12.85,
+  "trajectory": [
+    {
+      "step": 1000,
+      "tokens_m": 8.19,
+      "train_loss": 2.1555,
+      "val_ppl_t1024": 14.745,
+      "max_over_std": 5.79,
+      "mean_kurtosis": 3.053,
+      "k_nnz_pct": 0.65
+    },
+    {
+      "step": 2000,
+      "tokens_m": 16.38,
+      "train_loss": 1.9543,
+      "val_ppl_t1024": 9.036,
+      "max_over_std": 6.6,
+      "mean_kurtosis": 3.083,
+      "k_nnz_pct": 0.88
+    },
+    {
+      "step": 3000,
+      "tokens_m": 24.58,
+      "train_loss": 1.8549,
+      "val_ppl_t1024": 8.212,
+      "max_over_std": 6.94,
+      "mean_kurtosis": 3.092,
+      "k_nnz_pct": 1.31
+    },
+    {
+      "step": 4000,
+      "tokens_m": 32.77,
+      "train_loss": 1.5129,
+      "val_ppl_t1024": 7.848,
+      "max_over_std": 6.96,
+      "mean_kurtosis": 3.097,
+      "k_nnz_pct": 2.15
+    },
+    {
+      "step": 5000,
+      "tokens_m": 40.96,
+      "train_loss": 1.3401,
+      "val_ppl_t1024": 7.567,
+      "max_over_std": 6.83,
+      "mean_kurtosis": 3.097,
+      "k_nnz_pct": 2.28
+    },
+    {
+      "step": 6000,
+      "tokens_m": 49.15,
+      "train_loss": 1.18,
+      "val_ppl_t1024": 6.978,
+      "max_over_std": 6.84,
+      "mean_kurtosis": 3.094,
+      "k_nnz_pct": 2.33
+    }
+  ],
+  "best_outliers": {
+    "max_over_std": 6.837,
+    "mean_kurtosis": 3.094,
+    "k_nnz_total": 953062.0,
+    "k_nnz_pct": 2.331
+  },
+  "decode": {
+    "fp32_tps_ctx768": 687.7,
+    "packed_int4_tps_ctx768": 784.3,
+    "vram_comp_x": 6.58
+  },
+  "kv_cache_t1024": [
+    {
+      "name": "FP32 Uncompressed",
+      "bpw": 32.0,
+      "comp_x": 1.0,
+      "k_nnz": 0.0,
+      "ppl": 8.259
+    },
+    {
+      "name": "Control RTN INT4",
+      "bpw": 4.0,
+      "comp_x": 8.0,
+      "k_nnz": 0.0,
+      "ppl": 8.345
+    },
+    {
+      "name": "Control RTN INT3",
+      "bpw": 3.0,
+      "comp_x": 10.67,
+      "k_nnz": 0.0,
+      "ppl": 8.735
+    },
+    {
+      "name": "Control RTN INT2",
+      "bpw": 2.0,
+      "comp_x": 16.0,
+      "k_nnz": 0.0,
+      "ppl": 44.039
+    },
+    {
+      "name": "TORUS TwoErrorKVCache (r=24)",
+      "bpw": 0.57,
+      "comp_x": 56.28,
+      "k_nnz": 100.2,
+      "ppl": 10.718
+    },
+    {
+      "name": "TORUS TwoErrorKVCache (r=40)",
+      "bpw": 0.94,
+      "comp_x": 34.02,
+      "k_nnz": 52.0,
+      "ppl": 8.735
+    },
+    {
+      "name": "TORUS TwoErrorKVCache (r=64)",
+      "bpw": 1.5,
+      "comp_x": 21.32,
+      "k_nnz": 19.0,
+      "ppl": 8.32
+    }
+  ],
+  "codegen": {
+    "greedy_ast60": 51.7,
+    "greedy_nt60": 46.7,
+    "rep118_ast60": 63.3,
+    "rep118_nt60": 63.3,
+    "live_twoerr_kv_ast60": 71.7,
+    "live_twoerr_kv_nt60": 70.0,
+    "samples": [
+      {
+        "module": "base64.py",
+        "func": "_85encode",
+        "ast_ok": true,
+        "source": "def _85encode(b, chars, chars2, pad=False, foldnuls=False, foldspaces=False):\n    \"\"\"\n    >>> _85encode(b)\n    'a-85char'\n    >>> _85encode(b)\n    'a-85char'\n    >>> _85encode(b)\n    'a-85char'\n    >>> _85encode(b)\n    'a-85char'\n    \"\"\"\n\n    if chars is None:\n        return binascii.unhexlify(s)\n    return binascii.unhexlify(s)"
+      },
+      {
+        "module": "glob.py",
+        "func": "escape",
+        "ast_ok": true,
+        "source": "def escape(pathname):\n    \"\"\"Return the escaped string for a given path.\n\n    This function is called by default and returns None if no recursive\n    object is found.\n\n    If *pathname* is not specified, returns None if no recursive object\n    is found.\n\n    If *pathname* is specified, returns the escaped string for which\n    the given path will be included as a string.\n\n    \"\"\"\n    if isinstance(pattern, bytes):\n        return pattern.encode('utf-8')\n    else:\n        return None"
+      },
+      {
+        "module": "pkgutil.py",
+        "func": "read_code",
+        "ast_ok": true,
+        "source": "def read_code(stream):\n    \"\"\"Read the stream from a code object.\"\"\"\n\n    if sys.platform == \"win32\":\n        return\n\n    # We use a real-world one to be written to avoid race conditions\n    # (e.g., on Windows)\n    stream = stream.read()\n    if stream is None:\n        stream = sys.stderr\n    else:\n        stream = sys.stderr\n\n    if sys.platform == 'win32':\n        import warnings"
+      },
+      {
+        "module": "argparse.py",
+        "func": "_copy_items",
+        "ast_ok": true,
+        "source": "def _copy_items(items):\n    \"\"\"Return a list of all values for their arguments.\"\"\"\n    if isinstance(items, dict):\n        items = [items]\n    else:\n        # Add an entry from the list\n        items = [items[0]]\n        for item in items:\n            items.append('%s=%r' % (item, item))\n\n    return ''.join(items)"
+      },
+      {
+        "module": "ntpath.py",
+        "func": "splitdrive",
+        "ast_ok": true,
+        "source": "def splitdrive(p):\n    \"\"\"Return the path in the path.\"\"\"\n\n    sep = sep if sep else None\n    if sep:\n        sep = sep.join(sep)\n\n        # Set the path to separate path, and remove it\n        sep = sep + sep\n        sep = sep + sep\n        sep = sep + sep\n\n    return sep"
+      }
+    ]
+  },
+  "crt": {
+    "clean": true,
+    "bit_caught": true,
+    "p1_caught": true,
+    "ms": 0.703
+  },
+  "erasure": {
+    "mb": 172.06,
+    "enc_ms": 1629.0,
+    "rec_ms": 2030.2,
+    "max_diff": 0.0,
+    "ppl_rec": 6.978
+  },
+  "total_wall_min": 17.22
+}

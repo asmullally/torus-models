@@ -1,0 +1,14 @@
+{
+  "name": "torus-code-7m-int4-niah",
+  "desc": "7.34M 2L Split-Lattice INT4 Code + Synthetic Needle-in-a-Haystack (Stage 1)",
+  "tok_path": "../tokenizers/bpe_512.json",
+  "vocab_size": 512,
+  "dim": 512,
+  "n_layers": 2,
+  "n_heads": 8,
+  "hidden_dim": 1536,
+  "max_seq_len": 288,
+  "bits": 4,
+  "deadzone": 0.55,
+  "qk_norm": false
+}

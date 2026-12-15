@@ -1,0 +1,249 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080 (sm_120)",
+  "dataset": {
+    "vocab_size": 2048,
+    "train_files": 2590,
+    "val_files": 263,
+    "raw_train_mb": 34.75,
+    "raw_val_mb": 2.6,
+    "train_tokens": 12264334,
+    "val_tokens": 874844,
+    "bytes_per_token": 2.83,
+    "func_prompts": 60,
+    "build_sec": 51.78
+  },
+  "group_a": [
+    {
+      "label": "1. Baseline Blackwell BF16 (FP32 wts)",
+      "params_m": 43.01,
+      "steps": 1000,
+      "tokens_m": 6.14,
+      "train_loss": 2.255,
+      "val_py_ppl": 13.808,
+      "ast_pct": 0.0,
+      "nt_ast_pct": 0.0,
+      "max_over_std": 7.35,
+      "mean_kurtosis": 3.05,
+      "k_nnz_pct": 0.0,
+      "tok_s": 44075.0,
+      "train_sec": 139.4
+    },
+    {
+      "label": "2. Control Plain RTN INT4 STE",
+      "params_m": 43.01,
+      "steps": 1000,
+      "tokens_m": 6.14,
+      "train_loss": 2.2867,
+      "val_py_ppl": 14.267,
+      "ast_pct": 0.0,
+      "nt_ast_pct": 0.0,
+      "max_over_std": 6.05,
+      "mean_kurtosis": 3.06,
+      "k_nnz_pct": 0.0,
+      "tok_s": 43269.0,
+      "train_sec": 142.0
+    },
+    {
+      "label": "3. TORUS Split-Lattice INT4 STE",
+      "params_m": 43.01,
+      "steps": 1000,
+      "tokens_m": 6.14,
+      "train_loss": 2.2511,
+      "val_py_ppl": 13.593,
+      "ast_pct": 0.0,
+      "nt_ast_pct": 0.0,
+      "max_over_std": 5.83,
+      "mean_kurtosis": 3.05,
+      "k_nnz_pct": 0.73,
+      "tok_s": 43610.0,
+      "train_sec": 140.9
+    },
+    {
+      "label": "4. Control Plain RTN INT3 STE",
+      "params_m": 43.01,
+      "steps": 1000,
+      "tokens_m": 6.14,
+      "train_loss": 2.3079,
+      "val_py_ppl": 15.038,
+      "ast_pct": 0.0,
+      "nt_ast_pct": 0.0,
+      "max_over_std": 6.32,
+      "mean_kurtosis": 3.05,
+      "k_nnz_pct": 0.0,
+      "tok_s": 43620.0,
+      "train_sec": 140.9
+    },
+    {
+      "label": "5. TORUS Split-Lattice INT3 STE",
+      "params_m": 43.01,
+      "steps": 1000,
+      "tokens_m": 6.14,
+      "train_loss": 2.3198,
+      "val_py_ppl": 14.466,
+      "ast_pct": 0.0,
+      "nt_ast_pct": 0.0,
+      "max_over_std": 6.75,
+      "mean_kurtosis": 3.06,
+      "k_nnz_pct": 0.81,
+      "tok_s": 43431.0,
+      "train_sec": 141.5
+    },
+    {
+      "label": "6. Control Plain RTN INT2 Ternary",
+      "params_m": 43.01,
+      "steps": 1000,
+      "tokens_m": 6.14,
+      "train_loss": 2.5892,
+      "val_py_ppl": 19.035,
+      "ast_pct": 0.0,
+      "nt_ast_pct": 0.0,
+      "max_over_std": 6.21,
+      "mean_kurtosis": 2.93,
+      "k_nnz_pct": 0.0,
+      "tok_s": 43543.0,
+      "train_sec": 141.1
+    },
+    {
+      "label": "7. TORUS Split-Lattice INT2 Ternary",
+      "params_m": 43.01,
+      "steps": 1000,
+      "tokens_m": 6.14,
+      "train_loss": 2.571,
+      "val_py_ppl": 19.131,
+      "ast_pct": 0.0,
+      "nt_ast_pct": 0.0,
+      "max_over_std": 6.84,
+      "mean_kurtosis": 2.96,
+      "k_nnz_pct": 0.75,
+      "tok_s": 43792.0,
+      "train_sec": 140.3
+    }
+  ],
+  "group_b": [
+    {
+      "label": "8. Uniform Random SL INT4 (50% Spam Pool)",
+      "val_py_ppl": 36.872,
+      "ast_pct": 0.0,
+      "nt_ast_pct": 0.0,
+      "spam_pct": 49.7,
+      "curate_sec": 0.0,
+      "tok_s": 43033.0,
+      "train_sec": 114.2
+    },
+    {
+      "label": "9. TORUS SL INT4 + App.B Curator (50% Spam)",
+      "val_py_ppl": 27.601,
+      "ast_pct": 0.0,
+      "nt_ast_pct": 0.0,
+      "spam_pct": 15.6,
+      "curate_sec": 0.6,
+      "tok_s": 43044.0,
+      "train_sec": 114.2
+    }
+  ],
+  "flagship": {
+    "flagship_ckpt": "stage2_torus_43m_int4_python.npz",
+    "ckpt_mb": 172.06,
+    "flagship_val_ppl": 8.824,
+    "flagship_ast60_pct": 65.0,
+    "flagship_nt_ast60_pct": 63.3,
+    "flagship_outliers": {
+      "max_over_std": 5.996,
+      "mean_kurtosis": 3.055,
+      "k_nnz_total": 458103.0,
+      "k_nnz_pct": 1.12
+    },
+    "samples": [
+      {
+        "module": "hashlib.py",
+        "func": "file_digest",
+        "ast_ok": true,
+        "source": "def file_digest(fileobj, digest, /, *, _bufsize=2**18):\n    \"\"\"\n    Return a file-like object that can be used to a file-like object.\n    \"\"\"\n    if digest:\n        return None\n    if digest:\n        return None\n    if digest:\n        return None\n    if digest:\n        return None\n    if digest:\n        return None\n    if digest:\n        return None\n    if digest:\n        return None\n    if digest:\n        return None"
+      },
+      {
+        "module": "pkgutil.py",
+        "func": "read_code",
+        "ast_ok": true,
+        "source": "def read_code(stream):\n    \"\"\"\n    Return the stream info.\n\n    This is a module that is a module that is a module.\n    \"\"\"\n    if stream.is_file():\n        return None\n    if stream.is_file():\n        return None\n    if stream.is_file():\n        return None\n    if stream.is_file():\n        return None\n    if stream.is_file():\n        return None\n    if stream.is_file():\n        return None"
+      },
+      {
+        "module": "glob.py",
+        "func": "_glob1",
+        "ast_ok": true,
+        "source": "def _glob1(dirname, pattern, dir_fd, dironly, include_hidden=False):\n    \"\"\"Global root directory names of the dirname and dir_fd\n    \"\"\"\n    if not dir_fd:\n        return None\n    if not dir_fd:\n        return None\n    if not dir_fd:\n        return None\n    if not dir_fd:\n        return None\n    if not dir_fd:\n        return None\n    if not dir_fd:\n        return None"
+      },
+      {
+        "module": "base64.py",
+        "func": "a85encode",
+        "ast_ok": true,
+        "source": "def a85encode(b, *, foldspaces=False, wrapcol=0, pad=False, adobe=False):\n    \"\"\"Add a binary buffer to a binary buffer.\n\n    If the buffer is a binary buffer, returns the buffer.\n    If the buffer is a binary buffer, returns the buffer.\n    If the buffer is a binary buffer, returns the buffer.\n    \"\"\"\n    if not b:\n        return b''.join(b)\n    return b''.join(b)"
+      },
+      {
+        "module": "ntpath.py",
+        "func": "splitext",
+        "ast_ok": true,
+        "source": "def splitext(p):\n    \"\"\"Return the current directory of the given p.\n\n    Return the current directory of the package.\n\n    Returns the current directory.\n    \"\"\"\n    p = p.partition('.')\n    if p.startswith('.'):\n        return p.partition('.')\n    return p.partition('.')"
+      }
+    ],
+    "kv_cache": [
+      {
+        "name": "FP32 Uncompressed",
+        "bpw": 32.0,
+        "comp_x": 1.0,
+        "k_nnz": 0.0,
+        "ppl": 8.333
+      },
+      {
+        "name": "Control RTN INT4",
+        "bpw": 4.0,
+        "comp_x": 8.0,
+        "k_nnz": 0.0,
+        "ppl": 8.404
+      },
+      {
+        "name": "Control RTN INT3",
+        "bpw": 3.0,
+        "comp_x": 10.67,
+        "k_nnz": 0.0,
+        "ppl": 8.625
+      },
+      {
+        "name": "Control RTN INT2",
+        "bpw": 2.0,
+        "comp_x": 16.0,
+        "k_nnz": 0.0,
+        "ppl": 22.034
+      },
+      {
+        "name": "TORUS TwoErrorKVCache (r=24)",
+        "bpw": 0.88,
+        "comp_x": 36.51,
+        "k_nnz": 9.4,
+        "ppl": 9.532
+      },
+      {
+        "name": "TORUS TwoErrorKVCache (r=40)",
+        "bpw": 1.46,
+        "comp_x": 21.94,
+        "k_nnz": 2.8,
+        "ppl": 8.566
+      }
+    ],
+    "crt_audit": {
+      "clean": true,
+      "bit_caught": true,
+      "p1_caught": true,
+      "ms": 0.685
+    },
+    "erasure": {
+      "mb": 172.06,
+      "encode_ms": 1569.1,
+      "recover_ms": 2036.6,
+      "max_diff": 0.0,
+      "ppl_rec": 8.824
+    },
+    "step1000_ast30_pct": 63.3,
+    "step1000_nt_ast30_pct": 50.0
+  },
+  "total_wall_min": 27.95
+}

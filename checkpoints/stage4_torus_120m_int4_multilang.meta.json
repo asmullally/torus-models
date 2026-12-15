@@ -1,0 +1,14 @@
+{
+  "name": "torus-code-120m-multilang",
+  "desc": "119.56M 12L 2.2-Epoch Split-Lattice INT4 Multi-Language Code+Docs (Stage 4)",
+  "tok_path": "../tokenizers/bpe_4096.json",
+  "vocab_size": 4096,
+  "dim": 768,
+  "n_layers": 12,
+  "n_heads": 12,
+  "hidden_dim": 3072,
+  "max_seq_len": 1024,
+  "bits": 4,
+  "deadzone": 0.65,
+  "qk_norm": true
+}
