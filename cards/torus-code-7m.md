@@ -13,7 +13,7 @@
 Trained from scratch on an NVIDIA RTX 5080 (`sm_120`) via the TORUS v3 autodiff engine on a zero-leakage workspace code + procedural AST-valid Python Multi-Depth Needle-in-a-Haystack (NIAH) benchmark with a strictly disjoint 80/20 `(key, value)` binding split (20% of key–value pairs never appear during training; random chance = `4.17%`).
 
 - **Disjoint Multi-Depth NIAH Recall (Far / Mid / Near):** `96.9%` exact retrieval across unseen `(key, value)` bindings
-- **Packed-INT4 Transformer Weight VRAM:** **`4.0 MB`** (`~6.6×` compression vs. FP32)
+- **Packed-INT4 + CSR $2^q K$ Memory Breakdown:** Block weights (+norms): `3.99 MiB` (`6.53×` vs. `26.01 MiB` FP32) · FP32 embed + LM head: `2.00 MiB` · **Total weights: `5.99 MiB` (`4.68×` vs. `28.01 MiB`)** · Dense FP32 KV-cache (`T=288`): `2.25 MiB` *(excludes scratch & CUDA driver context)*
 - **Primary Role:** Minimal reproducible checkpoint for verifying induction-head NIAH recall, Split-Lattice INT4 STE parity, and fast unit/CI inference tests.
 
 ## Limitations

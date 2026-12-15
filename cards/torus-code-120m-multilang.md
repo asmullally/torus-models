@@ -25,8 +25,8 @@
 
 | Systems & Deployment Metric | Verified Result |
 |---|---|
-| **Held-Out 60-Function Python AST Pass Rate** | Greedy `63.3%` · `rep=1.18` `65.0%` · **Live Causal `TwoErrorKVCache (r=48)` `70.0%`** |
-| **Packed-INT4 + CSR $2^q K$ Transformer VRAM** | **`65.2 MB`** (`6.63×` vs. `432.1 MB` FP32) |
+| **Held-Out 60-Function Python AST Syntax-Parseable Rate** | Greedy `63.3%` · `rep=1.18` `65.0%` · **Simulated Causal `TwoErrorKVCache (r=48)` `70.0%`** *(syntax via `ast.parse` only, NOT functional `pass@1`)* |
+| **Packed-INT4 + CSR $2^q K$ Memory Breakdown** | Block weights (+norms): `64.76 MiB` re-packed (`65.2 MiB` live `last_q_phys`) vs. `432.08 MiB` FP32 · FP32 embed + LM head: `24.00 MiB` · **Total weights: `88.76 MiB` (`5.14×` vs. `456.08 MiB`)** · Dense FP32 KV-cache (`T=1024`): `72.00 MiB` *(excludes `< 0.1 MiB` scratch & CUDA driver context)* |
 | **RTX 5080 C/CUDA-Graph Decode Throughput** | **`1,419.1 tok/s`** Stream (`1.55×` vs. `912.6`) / **`1,435.7 tok/s`** Burst (`1.58×` vs. `907.6`) |
 | **On-GPU `@verify(crt)` SDC Check (`3072×768`)** | **`1.069 ms`** (`100%` fault detection) |
 | **Appendix A Chunked Erasure Recovery (`478.27 MB`, 13 chunks, 2/6 wiped)** | **`max_diff = 0.0`** (`3.58 s` encode / `5.70 s` recover) |

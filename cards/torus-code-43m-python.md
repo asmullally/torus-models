@@ -19,11 +19,11 @@
 | Metric | Result |
 |---|---|
 | **Held-Out Val PPL (`T = 1024`)** | **`6.978`** (`14.745 -> 9.036 -> 8.212 -> 7.848 -> 7.567 -> 6.978`) |
-| **Held-Out 60-Function Python AST Pass Rate** | Greedy `51.7%` · `rep=1.18` `63.3%` · **Live Causal `TwoErrorKVCache (r=48)` `71.7%` (`70.0%` non-trivial)** |
-| **Packed-INT4 + CSR $2^q K$ Transformer VRAM** | **`23.7 MB`** (`6.58×` vs. `156.1 MB` FP32) |
+| **Held-Out 60-Function Python AST Syntax-Parseable Rate** | Greedy `51.7%` · `rep=1.18` `63.3%` · **Simulated Causal `TwoErrorKVCache (r=48)` `71.7%`** (`70.0%` non-trivial; *syntax via `ast.parse` only, NOT functional `pass@1`*) |
+| **Packed-INT4 + CSR $2^q K$ Memory Breakdown** | Block weights (+norms): `23.57 MiB` re-packed (`23.7 MiB` live `last_q_phys`) vs. `156.05 MiB` FP32 · FP32 embed + LM head: `8.00 MiB` · **Total weights: `31.58 MiB` (`5.20×` vs. `164.05 MiB`)** · Dense FP32 KV-cache (`T=1024`): `48.00 MiB` *(excludes `< 0.1 MiB` scratch & CUDA driver context)* |
 | **RTX 5080 C/CUDA-Graph Decode Throughput** | **`2,828 tok/s`** Stream / **`2,805 tok/s`** Burst (**`1.99×`** vs. FP32) |
 | **On-GPU `@verify(crt)` SDC Check** | **`0.703 ms`** (`100%` fault detection incl. `1,000,003` adversarial attack) |
 | **Appendix A Erasure Recovery (`k=4, m=6`, 2 wiped)** | **`172.06 MB`**, `max_diff = 0.0`, recovered `PPL = 6.978` (`1.63 s` enc / `2.03 s` rec) |
 
 ## Limitations
-Python-only vocabulary (`V = 2048`) trained on CPython stdlib and local packages (`49.15M` tokens); syntactic completion is strong (`71.7%` AST pass), while deeper semantic correctness reflects the 43M parameter budget.
+Python-only vocabulary (`V = 2048`) trained on CPython stdlib and local packages (`49.15M` tokens); syntactic parseability is high (`71.7%` via `ast.parse`), while functional/semantic correctness is **not** measured by AST parsing and reflects the compact 43M parameter budget.
